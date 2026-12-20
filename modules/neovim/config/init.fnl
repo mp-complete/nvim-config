@@ -1,0 +1,6 @@
+(require :config.options)
+(require :plugins)
+(require :config.lsp)
+(require :config.keymaps)
+(require :config.toggles)
+(require :config.colorscheme)
